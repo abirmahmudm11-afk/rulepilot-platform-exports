@@ -1,0 +1,2 @@
+Proprietary notice: Copyright (c) 2026 Abir Mahmud. All rights reserved.
+No open-source license is granted. Public availability does not grant permission to copy, modify, redistribute or commercially use this package.
