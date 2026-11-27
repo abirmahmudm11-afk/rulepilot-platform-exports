@@ -1,1 +1,8 @@
-{"name":"rulepilot","version":"1.5.0","description":"RulePilot Everything+ portable core for Claude Code: orchestration, evidence-based optimization, memory continuity, authorized security testing and transparent change reporting.","author":{"name":"Abir Mahmud"}}
+{
+  "name": "rulepilot",
+  "version": "1.6.0",
+  "description": "RulePilot Everything+ portable core for Claude Code: orchestration, evidence-based optimization, persistent knowledge capture, memory continuity, authorized security testing and transparent change reporting.",
+  "author": {
+    "name": "Abir Mahmud"
+  }
+}
