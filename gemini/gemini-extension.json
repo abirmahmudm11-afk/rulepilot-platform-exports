@@ -1,1 +1,6 @@
-{"name":"rulepilot","version":"1.5.0","description":"RulePilot Everything+ portable core for Gemini CLI: orchestration, evidence-based optimization, memory continuity, authorized security testing and transparent change reporting.","contextFileName":"GEMINI.md"}
+{
+  "name": "rulepilot",
+  "version": "1.6.0",
+  "description": "RulePilot Everything+ portable core for Gemini CLI: orchestration, evidence-based optimization, persistent knowledge capture, memory continuity, authorized security testing and transparent change reporting.",
+  "contextFileName": "GEMINI.md"
+}
