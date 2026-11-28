@@ -1,0 +1,33 @@
+{
+  "name": "rulepilot-claude-code",
+  "version": "1.7.0",
+  "description": "RulePilot platform-adapted Claude Code plugin with portable skills, slash commands, and shared knowledge library.",
+  "author": "Abir Mahmud",
+  "license": "Copyright (c) 2026 Abir Mahmud. All rights reserved.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abirmahmudm11-afk/rulepilot-platform-exports.git"
+  },
+  "skills": [
+    "skills/rulepilot-core",
+    "skills/everything-plus-intelligence",
+    "skills/memory-continuity",
+    "skills/authorized-security-testing",
+    "skills/change-reporting",
+    "skills/capability-acquisition-remix",
+    "skills/intent-context",
+    "skills/intent-and-example-understanding",
+    "skills/comprehensive-execution"
+  ],
+  "commands": [
+    "commands/plan.md",
+    "commands/research.md",
+    "commands/audit.md",
+    "commands/release.md"
+  ],
+  "authentication": {
+    "type": "none",
+    "note": "Skills are procedural instructions; authentication is handled by the host platform."
+  },
+  "contact_email": "abir.mahmud11@gmail.com"
+}      
